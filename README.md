@@ -6,7 +6,7 @@ Raccoon8 — 浣熊模拟器 32 人联机 Mod
 模组原作者链接：https://github.com/seiun06f2/Raccoon8
 
 下载
-下载仓库中的 Raccoon8-GitHub.zip，解压后按下面的步骤安装。
+下载仓库中的readmd Raccoon8-32p-final-v2-z.zip，解压后按下面的步骤安装。
 
 安装方式
 解压压缩包 放到游戏根目录内。
